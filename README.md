@@ -27,8 +27,8 @@
   <picture><img src="https://img.shields.io/badge/Keras-4169E1?style=flat&amp;logo=keras&amp;logoColor=white" alt="Keras"></picture>
   <picture><img src="https://img.shields.io/badge/BERT-4169E1?style=flat" alt="BERT"></picture>
   <picture><img src="https://img.shields.io/badge/ResNet50-4169E1?style=flat" alt="ResNet50"></picture>
-  <picture><img src="https://img.shields.io/badge/Power%20BI-4169E1?style=flat&amp;logoColor=white" alt="Power BI"></picture>
   <picture><img src="https://img.shields.io/badge/Jupyter%20Notebook-4169E1?style=flat&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter Notebook"></picture>
+  <picture><img src="https://img.shields.io/badge/Power%20BI-4169E1?style=flat&amp;logoColor=white" alt="Power BI"></picture>
   <picture><img src="https://img.shields.io/badge/Git-4169E1?style=flat&amp;logo=git&amp;logoColor=white" alt="Git"></picture>
 </p>
 
@@ -66,8 +66,8 @@
 |-|-|-|
 |[Уменьшение оттока клиентов оператора связи](https://github.com/crumblinq/telecom-churn-prediction) | Построил модель прогнозирования оттока абонентов. В зависимости от приоритетов бизнеса, предложил два порога классификации - один экономит на промо предложениях, другой больше охватывает  уходящих клиентов| Python, NumPy, pandas,  sklearn, LightGBM, CatBoost, seaborn, phik |
 |[Повышение активности постоянных покупателей интернет-магазина](https://github.com/crumblinq/customer-retention-analysis) | Сегментация покупателей, предсказание оттока и рекомендации для каждого сегмента -  кому напомнить о корзине, кому предложить скидку, а кого лучше не трогать | Python, pandas, sklearn, seaborn, SHAP |
+|[Оценка рисков для здоровья беременных](https://github.com/crumblinq/health-risk-classification) | Построил модель определения уровня риска при беременности на основе медицинских показателей. Особое внимание уделил выявлению пациенток с высоким риском | Python, NumPy, pandas, sklearn, LightGBM, seaborn |
 |[Прогнозирование заказов такси](https://github.com/crumblinq/taxi-demand-forecast) | Выделил пики загруженности, учел тренд и сезонность, построил модель прогноза заказов такси по часам| Python, NumPy, pandas, sklearn, statsmodels, LightGBM, CatBoost |
-
 
 
 ## Сертификаты и курсы
