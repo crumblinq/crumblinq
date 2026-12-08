@@ -19,7 +19,7 @@
 </table>
 -->
 
-<img src="https://api.iconify.design/lucide/circle-check.svg?color=%231F883D&width=17&height=17" align="baseline" alt=""> Открыт к предложениям о работе и стажировках в DS и ML · [Telegram](https://t.me/ddmitriy_sher)
+<picture><img src="https://api.iconify.design/lucide/circle-check.svg?color=%231F883D&width=17&height=17" align="bottom" alt=""></picture> Открыт к предложениям о работе и стажировках в DS и ML · [Telegram](https://t.me/ddmitriy_sher)
 
 ## **Мои навыки и инструменты**
 
