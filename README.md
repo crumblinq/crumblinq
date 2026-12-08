@@ -11,12 +11,15 @@
 
 <!--!<img src="https://img.shields.io/badge/Open%20to%20work-1F883D?style=flat" align="absmiddle" alt="Open to work"> Открыт к предложениям о работе и стажировках в DS и ML [Telegram](https://t.me/ddmitriy_sher)
 -->
-
+<!--!
 <table>
   <tr>
     <td>Открыт к предложениям о работе и стажировках в DS и ML · <a href="https://t.me/ddmitriy_sher">Telegram</a></td>
   </tr>
 </table>
+-->
+
+<img src="https://api.iconify.design/lucide/circle-check.svg?color=%231F883D&width=17&height=17" align="baseline" alt=""> Открыт к предложениям о работе и стажировках в DS и ML · [Telegram](https://t.me/ddmitriy_sher)
 
 ## **Мои навыки и инструменты**
 
